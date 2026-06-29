@@ -2,7 +2,7 @@ import Link from "next/link";
 
 export default function Navbar() {
   return (
-    <nav className="sticky top-0 z-50 bg-white/90 backdrop-blur-md border-b border-stone-200/70 shadow-sm">
+    <nav className="sticky top-0 z-50 bg-white/85 backdrop-blur-md border-b border-emerald-100/80 shadow-sm">
       <div className="max-w-6xl mx-auto px-6 h-16 flex items-center justify-between">
 
         {/* Logo mark */}

@@ -20,7 +20,8 @@
 }
 
 body {
-  background: var(--background);
+  background: linear-gradient(160deg, #e6f5ec 0%, #e0eeec 30%, #daeaed 55%, #d8e8f0 80%, #d6e4f0 100%);
+  background-attachment: fixed;
   color: var(--foreground);
   font-family: Arial, Helvetica, sans-serif;
 }
