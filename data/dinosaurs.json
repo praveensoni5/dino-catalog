@@ -1,0 +1,80 @@
+[
+  {
+    "id": "tyrannosaurus-rex",
+    "name": "Tyrannosaurus Rex",
+    "wikiTitle": "Tyrannosaurus",
+    "image": "",
+    "description": "One of the largest land predators ever, T-Rex ruled North America during the late Cretaceous period about 68–66 million years ago.",
+    "funFacts": [
+      "T-Rex had a bite force of around 12,800 pounds — strong enough to crush bone.",
+      "Its arms were only about 3 feet long, too short to reach its own mouth.",
+      "Scientists estimate T-Rex could live up to 28 years.",
+      "T-Rex had binocular vision similar to modern hawks, giving excellent depth perception."
+    ]
+  },
+  {
+    "id": "triceratops",
+    "name": "Triceratops",
+    "wikiTitle": "Triceratops",
+    "image": "",
+    "description": "A large horned herbivore from the late Cretaceous, Triceratops is recognized by its three facial horns and massive bony frill.",
+    "funFacts": [
+      "Triceratops could weigh up to 12 tons — heavier than a school bus.",
+      "It had up to 800 teeth arranged in batteries for slicing tough vegetation.",
+      "Its frill may have been used for display and temperature regulation, not just defense.",
+      "Triceratops was one of the last non-avian dinosaurs before the mass extinction."
+    ]
+  },
+  {
+    "id": "velociraptor",
+    "name": "Velociraptor",
+    "wikiTitle": "Velociraptor",
+    "image": "",
+    "description": "A small, feathered predator from Central Asia that lived about 75–71 million years ago — far closer to a turkey than the movie version.",
+    "funFacts": [
+      "Real Velociraptors were roughly the size of a turkey, not a human.",
+      "They had feathers covering their bodies and are closely related to modern birds.",
+      "Their iconic sickle claw was used to pin prey, not slash it.",
+      "Velociraptors had a brain-to-body ratio suggesting above-average dinosaur intelligence."
+    ]
+  },
+  {
+    "id": "brachiosaurus",
+    "name": "Brachiosaurus",
+    "wikiTitle": "Brachiosaurus",
+    "image": "",
+    "description": "One of the tallest and heaviest dinosaurs known, Brachiosaurus used its enormous neck to browse treetops during the Late Jurassic period.",
+    "funFacts": [
+      "Brachiosaurus could reach up to 85 feet long and weigh as much as 62 tons.",
+      "Its front legs were longer than its hind legs, giving it a giraffe-like posture.",
+      "It needed to eat an estimated 880 pounds of vegetation every single day.",
+      "Its heart may have weighed over 400 pounds to pump blood up its long neck."
+    ]
+  },
+  {
+    "id": "stegosaurus",
+    "name": "Stegosaurus",
+    "wikiTitle": "Stegosaurus",
+    "image": "",
+    "description": "A slow-moving Late Jurassic herbivore famous for the two rows of kite-shaped plates running along its back and its spike-tipped tail.",
+    "funFacts": [
+      "Stegosaurus had a brain roughly the size of a walnut for its massive body.",
+      "Its spiked tail (called a thagomizer) could swing with enough force to puncture bone.",
+      "The back plates may have helped regulate body temperature or attract mates.",
+      "Stegosaurus had a beak instead of front teeth for snipping low-growing plants."
+    ]
+  },
+  {
+    "id": "pterodactyl",
+    "name": "Pterodactyl",
+    "wikiTitle": "Pterodactylus",
+    "image": "",
+    "description": "One of the first pterosaurs ever discovered, Pterodactyl soared the Late Jurassic skies about 150 million years ago. Technically a pterosaur, not a dinosaur.",
+    "funFacts": [
+      "Pterodactyl had a wingspan of up to 3.5 feet — similar to a modern hawk.",
+      "It had hollow bones like modern birds, keeping it light enough to fly.",
+      "Pterodactyls likely snatched fish from the water's surface in flight.",
+      "Some pterosaur relatives had wingspans exceeding 30 feet — larger than many small planes."
+    ]
+  }
+]

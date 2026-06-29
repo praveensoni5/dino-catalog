@@ -1,0 +1,80 @@
+[
+  {
+    "id": "blue-whale",
+    "name": "Blue Whale",
+    "wikiTitle": "Blue whale",
+    "image": "",
+    "description": "The blue whale is the largest animal ever known to have existed on Earth, feeding almost exclusively on tiny shrimp-like krill despite its enormous size.",
+    "funFacts": [
+      "A blue whale's heart is the size of a small car and can be heard from 2 miles away.",
+      "Blue whale calves gain about 200 pounds per day during their first year.",
+      "Their calls can reach 188 decibels — louder than a jet engine.",
+      "A blue whale's tongue alone can weigh as much as an elephant."
+    ]
+  },
+  {
+    "id": "bottlenose-dolphin",
+    "name": "Bottlenose Dolphin",
+    "wikiTitle": "Common bottlenose dolphin",
+    "image": "",
+    "description": "Highly intelligent and social, bottlenose dolphins live in groups called pods and communicate through a sophisticated system of clicks and whistles.",
+    "funFacts": [
+      "Bottlenose dolphins sleep with one eye open, resting only half their brain at a time.",
+      "Each dolphin has a unique signature whistle that acts like a name.",
+      "They can swim at speeds of up to 22 mph and leap 20 feet into the air.",
+      "They have been observed using sponges as tools to protect their snouts while foraging."
+    ]
+  },
+  {
+    "id": "orca",
+    "name": "Orca (Killer Whale)",
+    "wikiTitle": "Orca",
+    "image": "",
+    "description": "The orca is actually the largest member of the dolphin family. Apex predators known for their striking black-and-white coloration and remarkable intelligence.",
+    "funFacts": [
+      "Orcas live in tight-knit family groups led by the oldest female, who can live over 90 years.",
+      "Different orca pods have distinct dialects — their own unique set of calls.",
+      "Orcas are the only non-human animals known to hunt great white sharks.",
+      "They teach hunting techniques to their young — a form of cultural transmission."
+    ]
+  },
+  {
+    "id": "humpback-whale",
+    "name": "Humpback Whale",
+    "wikiTitle": "Humpback whale",
+    "image": "",
+    "description": "Famous for their elaborate songs and acrobatic breaching, humpbacks undertake some of the longest migrations of any mammal — up to 16,000 miles round trip.",
+    "funFacts": [
+      "Only male humpbacks sing, producing complex songs that can last up to 20 minutes.",
+      "Humpbacks use 'bubble-net feeding' — they blow spiraling bubbles to herd fish into a ball.",
+      "Their pectoral fins are the longest of any animal, reaching up to 16 feet.",
+      "Scientists identify individual humpbacks by the unique patterns on the underside of their flukes."
+    ]
+  },
+  {
+    "id": "manatee",
+    "name": "West Indian Manatee",
+    "wikiTitle": "West Indian manatee",
+    "image": "",
+    "description": "Often called sea cows, manatees are large, slow-moving herbivores found in shallow coastal waters. Despite their bulk, they are graceful swimmers.",
+    "funFacts": [
+      "Manatees are more closely related to elephants than to whales or dolphins.",
+      "They must surface to breathe every 3–5 minutes, though they can hold their breath for 20 minutes at rest.",
+      "Manatees replace their teeth throughout their lives — new teeth grow from the back and migrate forward.",
+      "Their biggest threat is boat strikes — they have no natural predators."
+    ]
+  },
+  {
+    "id": "california-sea-lion",
+    "name": "California Sea Lion",
+    "wikiTitle": "California sea lion",
+    "image": "",
+    "description": "Highly intelligent and playful pinnipeds native to western North America, sea lions form large, noisy colonies on rocky coastlines.",
+    "funFacts": [
+      "California sea lions can rotate their hind flippers forward to walk on all fours on land.",
+      "They can dive to depths of over 900 feet and hold their breath for up to 10 minutes.",
+      "Sea lions are capable of learning abstract concepts and symbolic reasoning.",
+      "They sleep both on land and at sea, sometimes floating vertically — a posture called 'bottling'."
+    ]
+  }
+]
