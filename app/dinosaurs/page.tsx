@@ -1,17 +1,9 @@
 import Link from "next/link";
 import Image from "next/image";
 import dinosaurs from "@/data/dinosaurs.json";
-import { getWikipediaImage } from "@/lib/wikipedia";
 import Navbar from "@/app/components/Navbar";
 
-export default async function DinosaursPage() {
-  const items = await Promise.all(
-    dinosaurs.map(async (dino) => ({
-      ...dino,
-      imageUrl: await getWikipediaImage(dino.wikiTitle),
-    }))
-  );
-
+export default function DinosaursPage() {
   return (
     <div className="min-h-screen font-sans">
       <Navbar />
@@ -42,33 +34,25 @@ export default async function DinosaursPage() {
       {/* Grid */}
       <main className="max-w-6xl mx-auto px-6 py-14">
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-7">
-          {items.map((dino) => (
+          {dinosaurs.map((dino) => (
             <Link
               key={dino.id}
               href={`/dinosaur/${dino.id}`}
               className="group flex flex-col bg-white/90 backdrop-blur-sm rounded-2xl overflow-hidden border border-emerald-100/80 shadow-sm hover:shadow-xl hover:shadow-emerald-900/10 hover:-translate-y-1.5 transition-all duration-300"
             >
-              {/* Image */}
               <div className="relative h-52 overflow-hidden bg-stone-100">
-                {dino.imageUrl ? (
-                  <Image
-                    src={dino.imageUrl}
-                    alt={dino.name}
-                    fill
-                    className="object-cover transition-transform duration-500 group-hover:scale-110"
-                  />
-                ) : (
-                  <div className="flex items-center justify-center h-full text-5xl">
-                    🦕
-                  </div>
-                )}
+                <Image
+                  src={dino.image}
+                  alt={dino.name}
+                  fill
+                  className="object-cover transition-transform duration-500 group-hover:scale-110"
+                />
                 <div className="absolute inset-0 bg-gradient-to-t from-black/30 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300" />
                 <span className="absolute top-3 left-3 bg-emerald-700 text-white text-[10px] font-bold uppercase tracking-widest px-2.5 py-1 rounded-full">
                   Dinosaur
                 </span>
               </div>
 
-              {/* Content */}
               <div className="flex flex-col flex-1 p-6">
                 <h2 className="text-xl font-bold text-stone-900 mb-2 group-hover:text-emerald-700 transition-colors duration-200">
                   {dino.name}

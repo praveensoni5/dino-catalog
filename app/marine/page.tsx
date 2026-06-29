@@ -1,17 +1,9 @@
 import Link from "next/link";
 import Image from "next/image";
 import marineAnimals from "@/data/marine.json";
-import { getWikipediaImage } from "@/lib/wikipedia";
 import Navbar from "@/app/components/Navbar";
 
-export default async function MarinePage() {
-  const items = await Promise.all(
-    marineAnimals.map(async (animal) => ({
-      ...animal,
-      imageUrl: await getWikipediaImage(animal.wikiTitle),
-    }))
-  );
-
+export default function MarinePage() {
   return (
     <div className="min-h-screen font-sans">
       <Navbar />
@@ -42,33 +34,25 @@ export default async function MarinePage() {
       {/* Grid */}
       <main className="max-w-6xl mx-auto px-6 py-14">
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-7">
-          {items.map((animal) => (
+          {marineAnimals.map((animal) => (
             <Link
               key={animal.id}
               href={`/marine/${animal.id}`}
               className="group flex flex-col bg-white/90 backdrop-blur-sm rounded-2xl overflow-hidden border border-teal-100/80 shadow-sm hover:shadow-xl hover:shadow-teal-900/10 hover:-translate-y-1.5 transition-all duration-300"
             >
-              {/* Image */}
               <div className="relative h-52 overflow-hidden bg-stone-100">
-                {animal.imageUrl ? (
-                  <Image
-                    src={animal.imageUrl}
-                    alt={animal.name}
-                    fill
-                    className="object-cover transition-transform duration-500 group-hover:scale-110"
-                  />
-                ) : (
-                  <div className="flex items-center justify-center h-full text-5xl">
-                    🐋
-                  </div>
-                )}
+                <Image
+                  src={animal.image}
+                  alt={animal.name}
+                  fill
+                  className="object-cover transition-transform duration-500 group-hover:scale-110"
+                />
                 <div className="absolute inset-0 bg-gradient-to-t from-black/30 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300" />
                 <span className="absolute top-3 left-3 bg-teal-700 text-white text-[10px] font-bold uppercase tracking-widest px-2.5 py-1 rounded-full">
                   Marine
                 </span>
               </div>
 
-              {/* Content */}
               <div className="flex flex-col flex-1 p-6">
                 <h2 className="text-xl font-bold text-stone-900 mb-2 group-hover:text-teal-700 transition-colors duration-200">
                   {animal.name}

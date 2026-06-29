@@ -3,7 +3,7 @@
     "id": "tyrannosaurus-rex",
     "name": "Tyrannosaurus Rex",
     "wikiTitle": "Tyrannosaurus",
-    "image": "",
+    "image": "/images/dinosaurs/tyrannosaurus-rex.jpg",
     "description": "One of the largest land predators ever, T-Rex ruled North America during the late Cretaceous period about 68–66 million years ago.",
     "funFacts": [
       "T-Rex had a bite force of around 12,800 pounds — strong enough to crush bone.",
@@ -16,7 +16,7 @@
     "id": "triceratops",
     "name": "Triceratops",
     "wikiTitle": "Triceratops",
-    "image": "",
+    "image": "/images/dinosaurs/triceratops.jpg",
     "description": "A large horned herbivore from the late Cretaceous, Triceratops is recognized by its three facial horns and massive bony frill.",
     "funFacts": [
       "Triceratops could weigh up to 12 tons — heavier than a school bus.",
@@ -29,7 +29,7 @@
     "id": "velociraptor",
     "name": "Velociraptor",
     "wikiTitle": "Velociraptor",
-    "image": "",
+    "image": "/images/dinosaurs/velociraptor.jpg",
     "description": "A small, feathered predator from Central Asia that lived about 75–71 million years ago — far closer to a turkey than the movie version.",
     "funFacts": [
       "Real Velociraptors were roughly the size of a turkey, not a human.",
@@ -42,7 +42,7 @@
     "id": "brachiosaurus",
     "name": "Brachiosaurus",
     "wikiTitle": "Brachiosaurus",
-    "image": "",
+    "image": "/images/dinosaurs/brachiosaurus.jpg",
     "description": "One of the tallest and heaviest dinosaurs known, Brachiosaurus used its enormous neck to browse treetops during the Late Jurassic period.",
     "funFacts": [
       "Brachiosaurus could reach up to 85 feet long and weigh as much as 62 tons.",
@@ -55,7 +55,7 @@
     "id": "stegosaurus",
     "name": "Stegosaurus",
     "wikiTitle": "Stegosaurus",
-    "image": "",
+    "image": "/images/dinosaurs/stegosaurus.jpg",
     "description": "A slow-moving Late Jurassic herbivore famous for the two rows of kite-shaped plates running along its back and its spike-tipped tail.",
     "funFacts": [
       "Stegosaurus had a brain roughly the size of a walnut for its massive body.",
@@ -68,7 +68,7 @@
     "id": "pterodactyl",
     "name": "Pterodactyl",
     "wikiTitle": "Pterodactylus",
-    "image": "",
+    "image": "/images/dinosaurs/pterodactyl.png",
     "description": "One of the first pterosaurs ever discovered, Pterodactyl soared the Late Jurassic skies about 150 million years ago. Technically a pterosaur, not a dinosaur.",
     "funFacts": [
       "Pterodactyl had a wingspan of up to 3.5 feet — similar to a modern hawk.",

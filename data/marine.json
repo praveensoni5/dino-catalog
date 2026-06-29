@@ -3,7 +3,7 @@
     "id": "blue-whale",
     "name": "Blue Whale",
     "wikiTitle": "Blue whale",
-    "image": "",
+    "image": "/images/marine/blue-whale.jpg",
     "description": "The blue whale is the largest animal ever known to have existed on Earth, feeding almost exclusively on tiny shrimp-like krill despite its enormous size.",
     "funFacts": [
       "A blue whale's heart is the size of a small car and can be heard from 2 miles away.",
@@ -16,7 +16,7 @@
     "id": "bottlenose-dolphin",
     "name": "Bottlenose Dolphin",
     "wikiTitle": "Common bottlenose dolphin",
-    "image": "",
+    "image": "/images/marine/bottlenose-dolphin.jpg",
     "description": "Highly intelligent and social, bottlenose dolphins live in groups called pods and communicate through a sophisticated system of clicks and whistles.",
     "funFacts": [
       "Bottlenose dolphins sleep with one eye open, resting only half their brain at a time.",
@@ -29,7 +29,7 @@
     "id": "orca",
     "name": "Orca (Killer Whale)",
     "wikiTitle": "Orca",
-    "image": "",
+    "image": "/images/marine/orca.jpg",
     "description": "The orca is actually the largest member of the dolphin family. Apex predators known for their striking black-and-white coloration and remarkable intelligence.",
     "funFacts": [
       "Orcas live in tight-knit family groups led by the oldest female, who can live over 90 years.",
@@ -42,7 +42,7 @@
     "id": "humpback-whale",
     "name": "Humpback Whale",
     "wikiTitle": "Humpback whale",
-    "image": "",
+    "image": "/images/marine/humpback-whale.jpg",
     "description": "Famous for their elaborate songs and acrobatic breaching, humpbacks undertake some of the longest migrations of any mammal — up to 16,000 miles round trip.",
     "funFacts": [
       "Only male humpbacks sing, producing complex songs that can last up to 20 minutes.",
@@ -55,7 +55,7 @@
     "id": "manatee",
     "name": "West Indian Manatee",
     "wikiTitle": "West Indian manatee",
-    "image": "",
+    "image": "/images/marine/manatee.jpg",
     "description": "Often called sea cows, manatees are large, slow-moving herbivores found in shallow coastal waters. Despite their bulk, they are graceful swimmers.",
     "funFacts": [
       "Manatees are more closely related to elephants than to whales or dolphins.",
@@ -68,7 +68,7 @@
     "id": "california-sea-lion",
     "name": "California Sea Lion",
     "wikiTitle": "California sea lion",
-    "image": "",
+    "image": "/images/marine/california-sea-lion.jpg",
     "description": "Highly intelligent and playful pinnipeds native to western North America, sea lions form large, noisy colonies on rocky coastlines.",
     "funFacts": [
       "California sea lions can rotate their hind flippers forward to walk on all fours on land.",

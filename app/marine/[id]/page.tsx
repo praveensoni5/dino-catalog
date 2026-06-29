@@ -2,7 +2,6 @@ import { notFound } from "next/navigation";
 import Link from "next/link";
 import Image from "next/image";
 import marineAnimals from "@/data/marine.json";
-import { getWikipediaImage } from "@/lib/wikipedia";
 import Navbar from "@/app/components/Navbar";
 import MobileBackBar from "@/app/components/MobileBackBar";
 
@@ -26,37 +25,27 @@ export default async function MarineDetailPage({ params }: Props) {
   const animal = marineAnimals.find((a) => a.id === id);
   if (!animal) notFound();
 
-  const imageUrl = await getWikipediaImage(animal.wikiTitle);
-
   return (
     <div className="min-h-screen font-sans">
       <Navbar />
 
       {/* Hero image */}
       <div className="relative h-[55vh] min-h-72 bg-teal-950 overflow-hidden">
-        {imageUrl ? (
-          <Image
-            src={imageUrl}
-            alt={animal.name}
-            fill
-            className="object-cover opacity-80"
-            priority
-          />
-        ) : (
-          <div className="flex items-center justify-center h-full text-8xl">
-            🐋
-          </div>
-        )}
+        <Image
+          src={animal.image}
+          alt={animal.name}
+          fill
+          className="object-cover opacity-80"
+          priority
+        />
         <div className="absolute inset-0 bg-gradient-to-t from-teal-950 via-teal-950/30 to-transparent" />
 
-        {/* Breadcrumb */}
         <div className="absolute top-6 left-6 flex items-center gap-2 text-white/60 text-xs font-semibold uppercase tracking-widest">
           <Link href="/marine" className="hover:text-white transition-colors">
             ← Marine Mammals
           </Link>
         </div>
 
-        {/* Title */}
         <div className="absolute bottom-0 left-0 right-0 px-8 pb-10">
           <div className="max-w-4xl mx-auto">
             <span className="inline-block bg-teal-600 text-white text-[10px] font-bold uppercase tracking-widest px-3 py-1 rounded-full mb-3">
@@ -69,12 +58,9 @@ export default async function MarineDetailPage({ params }: Props) {
         </div>
       </div>
 
-      {/* Mobile back bar */}
       <MobileBackBar href="/marine" label="Back to Marine Mammals" variant="teal" />
 
-      {/* Content */}
       <main className="max-w-4xl mx-auto px-6 py-12 pb-28 sm:pb-12">
-        {/* Overview */}
         <div className="bg-white/90 backdrop-blur-sm rounded-2xl border border-teal-100 shadow-sm p-8 mb-6">
           <h2 className="text-xs font-bold uppercase tracking-widest text-teal-600 mb-4">
             Overview
@@ -84,7 +70,6 @@ export default async function MarineDetailPage({ params }: Props) {
           </p>
         </div>
 
-        {/* Fun Facts */}
         <div className="bg-white/90 backdrop-blur-sm rounded-2xl border border-teal-100 shadow-sm p-8">
           <h2 className="text-xs font-bold uppercase tracking-widest text-teal-600 mb-6">
             Fun Facts
