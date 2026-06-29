@@ -4,6 +4,7 @@ import Image from "next/image";
 import marineAnimals from "@/data/marine.json";
 import { getWikipediaImage } from "@/lib/wikipedia";
 import Navbar from "@/app/components/Navbar";
+import MobileBackBar from "@/app/components/MobileBackBar";
 
 interface Props {
   params: Promise<{ id: string }>;
@@ -68,8 +69,11 @@ export default async function MarineDetailPage({ params }: Props) {
         </div>
       </div>
 
+      {/* Mobile back bar */}
+      <MobileBackBar href="/marine" label="Back to Marine Mammals" variant="teal" />
+
       {/* Content */}
-      <main className="max-w-4xl mx-auto px-6 py-12">
+      <main className="max-w-4xl mx-auto px-6 py-12 pb-28 sm:pb-12">
         {/* Overview */}
         <div className="bg-white/90 backdrop-blur-sm rounded-2xl border border-teal-100 shadow-sm p-8 mb-6">
           <h2 className="text-xs font-bold uppercase tracking-widest text-teal-600 mb-4">
